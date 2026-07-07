@@ -1,0 +1,7 @@
+category,avg_rating,review_count,median_rating,avg_review_length,avg_polarity
+Refrigerator,4.6,240,5.0,29.36,0.47
+TV/Monitor,4.52,381,5.0,39.35,0.46
+Laptop,4.5,155,5.0,29.75,0.43
+Other,4.47,64,5.0,32.7,0.45
+Washing Machine,4.2,233,5.0,32.31,0.4
+Smartphone,4.08,1231,5.0,33.88,0.39
